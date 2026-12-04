@@ -139,3 +139,11 @@ Agregar una entrada por cambio con fecha, repositorio, archivo, motivo, descripc
 - NCT_MILENIO_SOLVER: el README ya distingue el nombre del repositorio del nombre del motor (NCT Visual Engine). El problema concreto detectado era únicamente el comando cd de instalación.
 - hanzzel-bot-builder: el README deja explícito que la descripción funcional y los pasos de uso están pendientes de documentar a partir de los archivos reales. No se añadieron funcionalidades por inferencia.
 - El índice maestro y este registro de continuidad ya existen en Hanzzel-corp/Hanzzel-corp/docs/; no se recrearon.
+
+## Actualización del índice maestro — 2026-12-04
+
+- Inventario público consultado: 24 repositorios. Se incorporó Hanzzel Modular Laptop (HML), según su README público, que declara dirección V0.6 y ausencia de prototipo físico.
+- Se explicitó la entrada del repositorio institucional, anteriormente enlazado en la sección de documentación relacionada.
+- Se actualizó la fecha del índice y se verificaron sus 24 entradas. Commit del índice: `0db1cad548c276597de5d360cea212e1f4dc2d94`. Relectura exacta posterior: OK.
+- Alcance de esta pasada: inventario público, índice maestro, registro de continuidad y README de HML. La revisión individual de los demás README, changelogs y checkpoints queda pendiente.
+- No se modificaron código, visibilidad ni resultados científicos.
