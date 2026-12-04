@@ -1,9 +1,9 @@
 # Índice maestro de proyectos — Hanzzel Corp
 
 **Responsable institucional:** José Zamora — Investigador principal independiente.  
-**Actualizado:** 2026-11-05.
+**Actualizado:** 2026-12-04.
 
-**Nota de mantenimiento:** en esta pasada se corrigieron README y rutas de ejecución de algunos repositorios públicos. No se agregaron ni retiraron proyectos del inventario. Los repositorios privados y sus documentos internos continúan excluidos.  
+**Nota de mantenimiento:** inventario de 24 repositorios públicos consultado el 04/12/2026. Se incorpora Hanzzel Modular Laptop y se explicita la entrada del repositorio institucional. Los repositorios privados y sus documentos internos continúan excluidos.  
 **Alcance:** repositorios públicos de la organización. Los repositorios privados y su documentación interna se mantienen fuera de este índice público.
 
 Este índice es un mapa de navegación, no una declaración de que todos los proyectos estén terminados, activos, integrados entre sí o validados. Para conocer el estado real de cada proyecto, consultar su README y sus documentos propios.
@@ -21,6 +21,8 @@ Este índice es un mapa de navegación, no una declaración de que todos los pro
 | Telegram AI Video Bot | [telegram-ai-video-bot](https://github.com/Hanzzel-corp/telegram-ai-video-bot) | Flujo de generación de video asistido por IA desde Telegram. |
 | IA-video / SVD-TelegramBot | [IA-video](https://github.com/Hanzzel-corp/IA-video) | Experimentos de generación local de video con IA. |
 | Portfolio | [hanzzel-corp.github.io](https://github.com/Hanzzel-corp/hanzzel-corp.github.io) | Sitio y portfolio público institucional. |
+| Hanzzel Modular Laptop (HML) | [hanzzel-modular-laptop](https://github.com/Hanzzel-corp/hanzzel-modular-laptop) | Proyecto de ingeniería de portátil Intel modular con independencia térmica y funcional; dirección V0.6 declarada, sin prototipo físico documentado. |
+| Hanzzel Corp | [Hanzzel-corp](https://github.com/Hanzzel-corp/Hanzzel-corp) | Repositorio institucional y documentación central. |
 
 ## NCT, matemática y experimentos computacionales
 
